@@ -108,7 +108,9 @@ The frontend communicates with the Flask backend through REST APIs, while MySQL 
 
 **Project Contributors:**
 - Mohammad Jubaid
-- Neha Srivastava
+- Abhimanyu Sharma
+- Santosh Singh Tomar
+- Prahlad Dubey
 
 **Faculty Guide:** Mr. Suraj Sharma
 
