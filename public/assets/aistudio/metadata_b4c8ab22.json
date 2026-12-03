@@ -1,0 +1,6 @@
+{
+  "name": "RentEase - Real Estate Rental Marketplace",
+  "description": "Full-stack Real Estate Rental Marketplace DBMS project connecting landlords and tenants with 8 core database entities, property listings, leases, payments, and maintenance management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
